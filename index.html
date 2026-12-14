@@ -202,6 +202,29 @@
       <div class="projects">
 
 
+        <!-- PROJECT: Overhead -->
+        <article class="project">
+          <div class="media ph-flight">
+            <img src="images/overhead.jpg" alt="World map in the Equal Earth projection covered in plane and cruise ship markers, coloured by type">
+          </div>
+          <div class="body">
+            <span class="tag">Science outreach · Web · Senior Honours project</span>
+            <h3>Overhead: flight and cruise emissions map</h3>
+            <p>A website to tackle climate apathy by making the carbon cost of travel visible: a world map of flights and cruise ships
+               with their CO₂, a daily Wordle-style puzzle, and a tool for writing to your MP.</p>
+            <ul class="points">
+              <li>Emissions use UK government (DESNZ 2026) conversion factors. Where no official figure exists (private jets, cruise ships) the site uses a deliberately conservative estimate from published data and says "at least"</li>
+              <li>Hand-built SVG map in D3 with Equal Earth, Mercator and 3D globe projections, smooth zoom towards the cursor, and a label-placement algorithm that picks which of 9,600 airports to name at each zoom level without overlaps</li>
+              <li>Daily game: guess the destination and aircraft or ship size from the CO₂ alone, with distance arrows on a map after each guess. Cruise routes follow shipping lanes worked out with a shortest-path search around the coastline</li>
+            </ul>
+            <div class="stack"><span>JavaScript</span><span>D3.js</span><span>SVG</span><span>Python</span><span>GitHub Actions</span></div>
+            <div class="links">
+              <a href="https://finlaymccormack13.github.io/overhead/" target="_blank" rel="noopener">Live site</a>
+              <a href="https://github.com/finlaymccormack13/overhead" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+        </article>
+
         <!-- PROJECT 4 -->
         <article class="project">
           <div class="media ph-orbit">
@@ -248,28 +271,6 @@
             <div class="links">
               <!-- Check university rules before publishing coursework source code -->
               <a href="#">Write-up</a>
-              <a href="#">Code</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT 2 -->
-        <article class="project">
-          <div class="media ph-flight">
-            <div class="placeholder">add screenshot → images/flights.jpg</div>
-          </div>
-          <div class="body">
-            <span class="tag">Science outreach · Web</span>
-            <h3>Live flight emissions map</h3>
-            <p>A website that shows live flights with estimated CO₂ emissions, built for a physics education outreach module.</p>
-            <ul class="points">
-              <li>[e.g. How CO₂ per flight is estimated]</li>
-              <li>[e.g. Equal Earth vs Mercator projections: why map choice changes perception]</li>
-              <li>[e.g. Audience, and what you learned about communicating science]</li>
-            </ul>
-            <div class="stack"><span>JavaScript</span><span>[mapping lib]</span><span>[flight API]</span></div>
-            <div class="links">
-              <a href="#">Live site</a>
               <a href="#">Code</a>
             </div>
           </div>
